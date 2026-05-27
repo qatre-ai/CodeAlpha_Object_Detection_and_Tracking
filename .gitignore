@@ -1,0 +1,9 @@
+echo # Virtual Environment > .gitignore
+echo venv/ >> .gitignore
+echo __pycache__/ >> .gitignore
+echo *.pyc >> .gitignore
+echo # Model weights (auto-downloaded) >> .gitignore
+echo *.pt >> .gitignore
+echo # OS files >> .gitignore
+echo .DS_Store >> .gitignore
+echo Thumbs.db >> .gitignore

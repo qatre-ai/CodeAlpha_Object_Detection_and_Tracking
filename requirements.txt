@@ -1,0 +1,19 @@
+# =====================================================================
+#  Real-Time Object Detection & Tracking — CodeAlpha Task 4
+#  Python Dependencies
+# =====================================================================
+#  Install everything at once:
+#      pip install -r requirements.txt
+# =====================================================================
+
+# Core video processing (cv2 module)
+opencv-python>=4.8.0
+
+# YOLOv8 object detection framework (includes PyTorch as a dependency)
+ultralytics>=8.1.0
+
+# Deep SORT multi-object tracker with built-in Re-ID embedder
+deep-sort-realtime>=1.0.2
+
+# NumPy (usually pulled in automatically, but listed for completeness)
+numpy>=1.24.0

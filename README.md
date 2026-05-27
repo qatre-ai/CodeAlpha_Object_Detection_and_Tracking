@@ -195,8 +195,10 @@ realtime-object-tracking/
 > *"The intersection of perception and intelligence is where the future is being built — one frame at a time."*
 
 [![LinkedIn](https://img.shields.io/badge/-Meraj%20Basiri-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meraj-basiri-ai)
+[![LinkedIn](https://img.shields.io/badge/-Meraj%20Basiri-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](www.linkedin.com/in/mani-alagheband)
 [![GitHub](https://img.shields.io/badge/-@meraj--basiri-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/meraj-basiri)
-[![Email](https://img.shields.io/badge/-meraj.basiri.ai@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:meraj.basiri.ai@gmail.com)
+[![GitHub](https://img.shields.io/badge/-@meraj--basiri-181717?style=flat-square&logo=github&logoColor=white)]([https://github.com/meraj-basiri](https://github.com/mani-alagheband))
+[![Email](https://img.shields.io/badge/-meraj.basiri.ai@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:meraj.basiriai@gmail.com)
 
 </td>
 </tr>
